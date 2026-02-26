@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TikTok Video Downloader</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="header">
+                <h1>🎵 TikTok Video Downloader</h1>
+                <p>Download video TikTok tanpa watermark dengan mudah</p>
+            </div>
+
+            <div class="input-section">
+                <input 
+                    type="text" 
+                    id="tiktokUrl" 
+                    placeholder="Paste TikTok video link here... (contoh: https://vm.tiktok.com/...)"
+                    class="input-field"
+                >
+                <button id="downloadBtn" class="btn-download">
+                    <span class="btn-text">Download Video</span>
+                    <span class="spinner hidden"></span>
+                </button>
+            </div>
+
+            <div id="errorMessage" class="error-message hidden"></div>
+            <div id="successMessage" class="success-message hidden"></div>
+
+            <div id="resultSection" class="result-section hidden">
+                <div class="video-preview">
+                    <video id="videoPreview" controls></video>
+                </div>
+                
+                <div class="download-options">
+                    <button id="downloadVideoBtn" class="btn-secondary">
+                        📥 Download Video
+                    </button>
+                    <button id="downloadAudioBtn" class="btn-secondary">
+                        🔊 Download Audio (MP3)
+                    </button>
+                    <button id="downloadPhotoBtn" class="btn-secondary hidden">
+                        📸 Download Cover
+                    </button>
+                </div>
+
+                <div class="video-info">
+                    <h3>Video Information</h3>
+                    <div class="info-item">
+                        <span class="label">Judul:</span>
+                        <span id="videoTitle" class="value">-</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Author:</span>
+                        <span id="videoAuthor" class="value">-</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Durasi:</span>
+                        <span id="videoDuration" class="value">-</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Views:</span>
+                        <span id="videoViews" class="value">-</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="features">
+                <h2>✨ Fitur Utama</h2>
+                <ul>
+                    <li>✅ Download tanpa watermark</li>
+                    <li>✅ Kualitas HD tersedia</li>
+                    <li>✅ Download audio/music (MP3)</li>
+                    <li>✅ Cepat dan mudah digunakan</li>
+                    <li>✅ Tanpa instalasi aplikasi</li>
+                </ul>
+            </div>
+
+            <div class="history">
+                <h3>📜 Riwayat Download</h3>
+                <div id="historyList" class="history-list">
+                    <p class="empty-history">Belum ada riwayat download</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
